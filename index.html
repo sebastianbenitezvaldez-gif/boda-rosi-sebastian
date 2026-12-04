@@ -106,6 +106,10 @@ body{background:#e9d6b6}
 .schedule-places h3{font:600 24px/1.2 'Cormorant Garamond',Georgia,serif;margin:0 0 6px}
 .schedule-places p{margin:3px 0 10px}
 .schedule-places a{display:inline-block;color:#63501e;text-underline-offset:3px;line-height:1.4;padding:6px 0}
+.schedule-places article{display:flex;flex-direction:column;align-items:center}
+.schedule-places .location-link{display:inline-flex;align-items:center;justify-content:center;margin-top:auto;min-height:44px;width:min(100%,145px);padding:6px 12px;border:1px solid #b68c4f;border-radius:24px;background:#fff1d540;text-decoration:none}
+.schedule-places .location-link:hover{background:#fff1d588}
+.schedule-places .location-link:focus-visible{outline:2px solid #79571c;outline-offset:3px}
 @media(max-width:470px){.schedule-places{grid-template-columns:1fr;gap:5px}}
 
 .original-landing{padding:clamp(25px,7vw,70px) 10px 64px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#f6ead1,#e8d2af 82%)}
@@ -216,13 +220,13 @@ body{background:#e9d6b6}
       <h3>Ceremonia religiosa</h3>
       <p><strong>20:30 h</strong></p>
       <p>Parroquia Sagrado Coraz&oacute;n de Jes&uacute;s<br>Barrio Estaci&oacute;n, Villarrica</p>
-      <a href="https://maps.app.goo.gl/VqjUhxfcuxFQ92uq8" target="_blank" rel="noopener noreferrer">C&oacute;mo llegar a la ceremonia</a>
+      <a class="location-link" href="https://maps.app.goo.gl/VqjUhxfcuxFQ92uq8" target="_blank" rel="noopener noreferrer" aria-label="C&oacute;mo llegar a la ceremonia">C&oacute;mo llegar</a>
     </article>
     <article>
       <h3>Recepci&oacute;n</h3>
       <p><strong>21:30 h</strong></p>
       <p>La Tranquera<br>Barrio Estaci&oacute;n, Villarrica</p>
-      <a href="https://maps.app.goo.gl/FsBLKPozzenfDzZf7?g_st=ac" target="_blank" rel="noopener noreferrer">C&oacute;mo llegar a la recepci&oacute;n</a>
+      <a class="location-link" href="https://maps.app.goo.gl/FsBLKPozzenfDzZf7?g_st=ac" target="_blank" rel="noopener noreferrer" aria-label="C&oacute;mo llegar a la recepci&oacute;n">C&oacute;mo llegar</a>
     </article>
   </div>
 </section>
