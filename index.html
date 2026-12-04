@@ -120,7 +120,8 @@ body{background:#e9d6b6}
 .second-portrait img{display:block;width:100%;height:auto;max-height:525px;object-fit:cover;object-position:50% 45%;border-radius:44% 44% 8px 8px / 24% 24% 8px 8px}
 
 .reference-hero{background:#f2e3c8}
-.cover-story{margin:0 clamp(12px,4.2vw,30px);padding:clamp(14px,5vw,35px) 18px clamp(20px,6vw,42px);text-align:center;border:1px solid #b58638;border-top:0;border-radius:0 0 44px 44px;color:#594624}
+.cover-story{position:relative;margin:-8px 4.15% 0 3.75%;padding:clamp(22px,6vw,43px) 18px clamp(20px,6vw,42px);text-align:center;color:#594624}
+.cover-story::before{content:'';position:absolute;inset:0;pointer-events:none;border:1px solid #b68c4f;border-top:0;border-radius:0 0 28px 28px;mask-image:linear-gradient(transparent,#000 25px);-webkit-mask-image:linear-gradient(transparent,#000 25px)}
 .cover-story .story-copy{max-width:38ch;margin:auto}
 .cover-story .eyebrow{color:#766039}
 .cover-story h2{font:400 clamp(39px,8vw,58px)/1.15 'Great Vibes','Cormorant Garamond',Georgia,serif;margin:6px 0 4px}
