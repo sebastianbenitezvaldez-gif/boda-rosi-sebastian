@@ -197,7 +197,7 @@ if (/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(rsvpUrl)) {
     if (!/^https:\/\/[a-z0-9-]+-script\.googleusercontent\.com$/.test(event.origin)) return;
     const data = event.data;
     if (data?.type !== 'boda-rsvp-height' || !Number.isFinite(data.height)) return;
-    frame.style.height = Math.max(94, Math.min(850, Math.ceil(data.height) + 44)) + 'px';
+    frame.style.height = Math.max(160, Math.min(850, Math.ceil(data.height) + 96)) + 'px';
   });
   frame.src = rsvpUrl + '?vista=rsvp&v=compacto';
   $('rsvp-frame').hidden = false;
